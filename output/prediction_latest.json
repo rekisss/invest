@@ -1,73 +1,60 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "08:01",
-  "xgb_prob_up": 0.383,
+  "date": "2026-11-30",
+  "generated_at": "08:02",
+  "xgb_prob_up": 0.379,
   "xgb_label": "偏空",
   "market_data": {
-    "vix": 26.8,
+    "vix": 23.81,
     "sp500_ret": -0.0025,
     "nasdaq_ret": -0.0062,
     "sox_ret": -0.0065,
     "tsm_adr_ret": -0.0196,
-    "futures_net": -106275.0,
-    "night_change": 242.0,
+    "futures_net": -107503.0,
+    "night_change": -197.0,
     "pcr": null,
-    "taiex_rsi": 41.6755084776579,
-    "macd_hist": -339.75925531779467,
-    "dist_ma20": -4.866259462532496,
-    "dist_ma60": -13.448333083608421,
-    "taiex_ret_5d": 1.886676737404902,
-    "taiex_ret_20d": -15.556955561721386,
+    "taiex_rsi": 42.22426940039236,
+    "macd_hist": -69.89434834456733,
+    "dist_ma20": -3.7969341632404063,
+    "dist_ma60": -12.879928869182045,
+    "taiex_ret_5d": 9.088417335738551,
+    "taiex_ret_20d": -13.051286654760762,
     "buyback_count": 0,
-    "disposition_count": 43,
-    "jpy_ret": 0.0005,
+    "disposition_count": 35,
+    "jpy_ret": 0.0004,
     "arkk_ret": -0.0015,
     "hyg_ret": 0.0012,
     "night_trend": "↑ 偏強",
     "market_revenue_yoy": 0.1408,
-    "market_foreign_holding_chg": -5.5376
+    "market_foreign_holding_chg": -6.1194
   },
   "regime": {
-    "label": "double_whipsaw",
-    "label_zh": "🔄 多空雙巴日",
-    "win_rate": 45.0
+    "label": "long_liquidate",
+    "label_zh": "💥 多殺多日",
+    "win_rate": 35.0
   },
   "scenario": {
-    "main_scenario": "VIX=26.8 高波動，方向不明，上下兩難，策略錯誤易被雙向停損",
-    "best_strategy": "縮小倉位 / 等待方向確認 / 以日內區間交易為主",
+    "main_scenario": "夜盤大跌 -197pt，多頭倉位鬆動，開盤可能持續賣壓，避免搶反彈",
+    "best_strategy": "等開盤30分鐘後觀察量能是否縮減，再考慮進場",
     "danger_signals": [
-      "外資空單極重（-106,275口），軋空風險高",
-      "VIX=26.8 高波動，假突破機率高",
-      "夜盤缺口 +242pt 過大，易反轉"
+      "外資空單極重（-107,503口），軋空風險高"
     ],
     "forbidden_actions": [
-      "禁止追多缺口超過200pt",
       "禁止反彈高點追多（軋空陷阱）"
     ]
   },
   "risk": {
-    "level": "high",
-    "score": 0.65,
+    "level": "medium",
+    "score": 0.25,
     "factors": [
       {
-        "name": "VIX偏高",
-        "description": "VIX=26.8，波動擴大",
-        "action": "縮小倉位50%"
-      },
-      {
         "name": "外資空單極重",
-        "description": "-106,275口，軋空/崩潰雙向風險",
+        "description": "-107,503口，軋空/崩潰雙向風險",
         "action": "避免重押方向"
-      },
-      {
-        "name": "夜盤大缺口",
-        "description": "夜盤 +242pt，開盤後可能快速反轉",
-        "action": "禁止追缺口超過200pt"
       }
     ]
   },
   "news_sentiment": {
-    "market_impact": -0.24,
+    "market_impact": -0.04,
     "key_events": [],
     "bullish_count": 0,
     "bearish_count": 0
