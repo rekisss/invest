@@ -237,18 +237,11 @@
   "taiex_change": 25.03,
   "taiex_pct": 0.0005583840370429436,
   "actual_up": true,
-  "pred_date": "2026-07-23",
-  "xgb_prob_up": 0.508,
-  "pred_label": "中性",
-  "directional": false,
   "taiex_close_legacy": 44825.78,
   "taiex_close_date": "2026-07-23",
   "close_source": "TWSE FMTQIK",
   "hit": null,
-  "hit_h5": null,
-  "ret_h5": -10.68,
-  "hit_h5_date": "2026-07-29",
-  "hit_h5_span_bdays": 5
+  "hit_h5": null
  },
  {
   "date": "2026-07-24",
@@ -268,18 +261,11 @@
   "taiex_change": -20.65,
   "taiex_pct": -0.0004730288783556229,
   "actual_up": false,
-  "pred_date": "2026-07-27",
-  "xgb_prob_up": 0.567,
-  "pred_label": "偏多",
-  "directional": true,
   "taiex_close_legacy": 43654.84,
   "taiex_close_date": "2026-07-27",
   "close_source": "TWSE FMTQIK",
-  "hit": false,
-  "hit_h5": false,
-  "ret_h5": -1.23,
-  "hit_h5_date": "2026-07-31",
-  "hit_h5_span_bdays": 5
+  "hit": null,
+  "hit_h5": null
  },
  {
   "date": "2026-07-28",
@@ -1947,7 +1933,10 @@
   "pred_label": "偏空",
   "directional": true,
   "hit": false,
-  "hit_h5": null
+  "hit_h5": false,
+  "ret_h5": 8.0,
+  "hit_h5_date": "2026-12-02",
+  "hit_h5_span_bdays": 5
  },
  {
   "date": "2026-11-27",
@@ -1975,6 +1964,36 @@
   "pred_date": "2026-11-30",
   "xgb_prob_up": 0.379,
   "pred_label": "偏空",
+  "directional": true,
+  "hit": false,
+  "hit_h5": null
+ },
+ {
+  "date": "2026-12-01",
+  "taiex_close": 41540.04,
+  "taiex_close_date": "2026-12-01",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": 420.49,
+  "taiex_pct": 0.010226036033954602,
+  "actual_up": true,
+  "pred_date": "2026-12-01",
+  "xgb_prob_up": 0.62,
+  "pred_label": "偏多",
+  "directional": true,
+  "hit": true,
+  "hit_h5": null
+ },
+ {
+  "date": "2026-12-02",
+  "taiex_close": 41252.01,
+  "taiex_close_date": "2026-12-02",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": -288.03,
+  "taiex_pct": -0.006933792071456812,
+  "actual_up": false,
+  "pred_date": "2026-12-02",
+  "xgb_prob_up": 0.59,
+  "pred_label": "偏多",
   "directional": true,
   "hit": false,
   "hit_h5": null
