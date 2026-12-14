@@ -1,60 +1,69 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-14",
   "generated_at": "08:02",
-  "xgb_prob_up": 0.62,
+  "xgb_prob_up": 0.595,
   "xgb_label": "偏多",
   "market_data": {
-    "vix": 21.83,
-    "sp500_ret": 0.0048,
-    "nasdaq_ret": 0.0084,
-    "sox_ret": -0.0065,
-    "tsm_adr_ret": -0.0093,
-    "futures_net": -97085.0,
-    "night_change": -158.0,
+    "vix": 23.25,
+    "sp500_ret": 0.0028,
+    "nasdaq_ret": 0.0109,
+    "sox_ret": 0.0424,
+    "tsm_adr_ret": 0.0207,
+    "futures_net": -96653.0,
+    "night_change": 642.0,
     "pcr": null,
-    "taiex_rsi": 41.95399128652025,
-    "macd_hist": 539.5575914142946,
-    "dist_ma20": -3.182671211128185,
-    "dist_ma60": -12.291990499723903,
-    "taiex_ret_5d": -6.170075801185993,
-    "taiex_ret_20d": -8.737532906989887,
+    "taiex_rsi": 36.33981293676941,
+    "macd_hist": -73.16091641114872,
+    "dist_ma20": -6.497129641036226,
+    "dist_ma60": -16.23197583624709,
+    "taiex_ret_5d": -9.998843042940631,
+    "taiex_ret_20d": -15.580173221622772,
     "buyback_count": 0,
-    "disposition_count": 24,
-    "jpy_ret": -0.0012,
-    "arkk_ret": 0.0111,
-    "hyg_ret": 0.0007,
+    "disposition_count": 20,
+    "jpy_ret": 0.0029,
+    "arkk_ret": 0.0067,
+    "hyg_ret": 0.0022,
     "night_trend": "↑ 偏強",
-    "market_revenue_yoy": 0.1408,
-    "market_foreign_holding_chg": -1.0945
+    "market_revenue_yoy": 0.1585,
+    "market_foreign_holding_chg": -3.5479
   },
   "regime": {
-    "label": "double_whipsaw",
-    "label_zh": "🔄 多空雙巴日",
-    "win_rate": 45.0
+    "label": "short_squeeze",
+    "label_zh": "⚠️ 軋空日",
+    "win_rate": 55.0
   },
   "scenario": {
-    "main_scenario": "VIX=21.8 高波動，方向不明，上下兩難，策略錯誤易被雙向停損",
-    "best_strategy": "縮小倉位 / 等待方向確認 / 以日內區間交易為主",
+    "main_scenario": "外資空單 -96,653 口，若開盤方向錯誤，空方被迫回補 → 先拉高再轉弱",
+    "best_strategy": "等開盤15分鐘方向確認後再進場，避免追空缺口",
     "danger_signals": [
-      "外資空單極重（-97,085口），軋空風險高"
+      "軋空風險：若開盤跳空向上超過150pt，空單需謹慎",
+      "外資空單極重（-96,653口），軋空風險高",
+      "夜盤缺口 +642pt 過大，易反轉"
     ],
     "forbidden_actions": [
-      "禁止反彈高點追多（軋空陷阱）"
+      "禁止追多缺口超過200pt",
+      "禁止反彈高點追多（軋空陷阱）",
+      "開盤前30分鐘禁止追空"
     ]
   },
   "risk": {
     "level": "medium",
-    "score": 0.25,
+    "score": 0.4,
     "factors": [
       {
         "name": "外資空單極重",
-        "description": "-97,085口，軋空/崩潰雙向風險",
+        "description": "-96,653口，軋空/崩潰雙向風險",
         "action": "避免重押方向"
+      },
+      {
+        "name": "夜盤大缺口",
+        "description": "夜盤 +642pt，開盤後可能快速反轉",
+        "action": "禁止追缺口超過200pt"
       }
     ]
   },
   "news_sentiment": {
-    "market_impact": -0.34,
+    "market_impact": 0.15,
     "key_events": [],
     "bullish_count": 0,
     "bearish_count": 0
