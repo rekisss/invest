@@ -16348,7 +16348,8 @@
     "entry_score": 1118.5,
     "ret_1d": -0.0304,
     "ret_5d": -0.0878,
-    "ret_10d": 0.0405
+    "ret_10d": 0.0405,
+    "ret_20d": 0.5456
    },
    {
     "stock_id": "5223",
@@ -16357,7 +16358,8 @@
     "entry_score": 1094.0,
     "ret_1d": 0.0125,
     "ret_5d_legacy": -0.1167,
-    "ret_10d_legacy": -0.0417
+    "ret_10d_legacy": -0.0417,
+    "ret_20d": -0.0667
    },
    {
     "stock_id": "2906",
@@ -16366,7 +16368,8 @@
     "entry_score": 1071.1,
     "ret_1d": 0.0036,
     "ret_5d": -0.0641,
-    "ret_10d": -0.0463
+    "ret_10d": -0.0463,
+    "ret_20d": -0.0925
    },
    {
     "stock_id": "4807",
@@ -16375,7 +16378,8 @@
     "entry_score": 1070.2,
     "ret_1d": -0.0113,
     "ret_5d": -0.1105,
-    "ret_10d": -0.0822
+    "ret_10d": -0.0822,
+    "ret_20d": -0.204
    },
    {
     "stock_id": "2610",
@@ -16384,7 +16388,8 @@
     "entry_score": 998.0,
     "ret_1d": 0.0176,
     "ret_5d": -0.0705,
-    "ret_10d": 0.0066
+    "ret_10d": 0.0066,
+    "ret_20d": -0.022
    },
    {
     "stock_id": "6743",
@@ -16393,7 +16398,8 @@
     "entry_score": 982.7,
     "ret_1d": 0.0186,
     "ret_5d": -0.1074,
-    "ret_10d": -0.1375
+    "ret_10d": -0.1375,
+    "ret_20d": 0.0158
    },
    {
     "stock_id": "2323",
@@ -16402,7 +16408,8 @@
     "entry_score": 981.0,
     "ret_1d": 0.0215,
     "ret_5d": -0.0601,
-    "ret_10d": 0.0
+    "ret_10d": 0.0,
+    "ret_20d": -0.133
    },
    {
     "stock_id": "6910",
@@ -16420,7 +16427,8 @@
     "entry_score": 968.6,
     "ret_1d": -0.0154,
     "ret_5d": -0.1062,
-    "ret_10d": -0.0651
+    "ret_10d": -0.0651,
+    "ret_20d": -0.0668
    },
    {
     "stock_id": "6807",
@@ -16429,7 +16437,8 @@
     "entry_score": 964.2,
     "ret_1d": -0.0632,
     "ret_5d": -0.1099,
-    "ret_10d": -0.0577
+    "ret_10d": -0.0577,
+    "ret_20d": -0.0948
    },
    {
     "stock_id": "2412",
@@ -16438,7 +16447,8 @@
     "entry_score": 957.8,
     "ret_1d": 0.0061,
     "ret_5d": 0.0061,
-    "ret_10d": 0.0092
+    "ret_10d": 0.0092,
+    "ret_20d": 0.0336
    },
    {
     "stock_id": "6690",
@@ -16456,7 +16466,8 @@
     "entry_score": 933.6,
     "ret_1d": -0.063,
     "ret_5d": -0.1111,
-    "ret_10d": 0.0796
+    "ret_10d": 0.0796,
+    "ret_20d": -0.0315
    },
    {
     "stock_id": "1236",
@@ -16465,7 +16476,8 @@
     "entry_score": 931.1,
     "ret_1d": 0.0,
     "ret_5d": -0.0795,
-    "ret_10d": -0.0277
+    "ret_10d": -0.0277,
+    "ret_20d": -0.0259
    },
    {
     "stock_id": "3054",
@@ -16474,7 +16486,8 @@
     "entry_score": 927.7,
     "ret_1d": -0.0031,
     "ret_5d": -0.0675,
-    "ret_10d": -0.0471
+    "ret_10d": -0.0471,
+    "ret_20d": -0.0973
    },
    {
     "stock_id": "2548",
@@ -16483,7 +16496,8 @@
     "entry_score": 925.3,
     "ret_1d": -0.0063,
     "ret_5d": -0.0766,
-    "ret_10d": -0.0084
+    "ret_10d": -0.0084,
+    "ret_20d": 0.0378
    },
    {
     "stock_id": "2886",
@@ -16492,7 +16506,8 @@
     "entry_score": 914.1,
     "ret_1d": 0.0037,
     "ret_5d": -0.0826,
-    "ret_10d": -0.1211
+    "ret_10d": -0.1211,
+    "ret_20d": -0.1358
    },
    {
     "stock_id": "3617",
@@ -16501,7 +16516,8 @@
     "entry_score": 911.9,
     "ret_1d": -0.0432,
     "ret_5d": -0.1201,
-    "ret_10d": -0.0919
+    "ret_10d": -0.0919,
+    "ret_20d": -0.2458
    },
    {
     "stock_id": "6112",
@@ -16510,7 +16526,8 @@
     "entry_score": 901.2,
     "ret_1d": -0.075,
     "ret_5d": -0.3185,
-    "ret_10d": -0.2216
+    "ret_10d": -0.2216,
+    "ret_20d": -0.1763
    },
    {
     "stock_id": "6708",
@@ -18000,7 +18017,7 @@
     "entry_score": 970.6,
     "ret_1d": 0.0824,
     "ret_5d_legacy": 0.0824,
-    "ret_10d": -0.1147
+    "ret_10d_legacy": -0.1147
    },
    {
     "stock_id": "3285",
@@ -18140,7 +18157,7 @@
     "entry_score": 739.8,
     "ret_1d_legacy": 0.0,
     "ret_5d_legacy": 0.0,
-    "ret_10d": 0.0
+    "ret_10d_legacy": 0.0
    },
    {
     "stock_id": "6683",
@@ -18158,7 +18175,7 @@
     "entry_score": 736.9,
     "ret_1d_legacy": 0.0402,
     "ret_5d": 0.0524,
-    "ret_10d": -0.0839
+    "ret_10d_legacy": -0.0839
    },
    {
     "stock_id": "2301",
@@ -18180,7 +18197,8 @@
     "close": 49.95,
     "entry_score": 1095.7,
     "ret_1d": -0.041,
-    "ret_5d": -0.1041
+    "ret_5d": -0.1041,
+    "ret_10d": -0.1021
    },
    {
     "stock_id": "1808",
@@ -18188,7 +18206,8 @@
     "close": 39.5,
     "entry_score": 1037.6,
     "ret_1d": 0.0595,
-    "ret_5d": 0.0051
+    "ret_5d": 0.0051,
+    "ret_10d": 0.0165
    },
    {
     "stock_id": "4916",
@@ -18196,7 +18215,8 @@
     "close": 109.5,
     "entry_score": 1036.0,
     "ret_1d": 0.0639,
-    "ret_5d": -0.0594
+    "ret_5d": -0.0594,
+    "ret_10d": -0.0639
    },
    {
     "stock_id": "3609",
@@ -18204,7 +18224,8 @@
     "close": 32.45,
     "entry_score": 983.4,
     "ret_1d_legacy": 0.0108,
-    "ret_5d_legacy": 0.1279
+    "ret_5d_legacy": 0.1279,
+    "ret_10d": 0.1217
    },
    {
     "stock_id": "6190",
@@ -18227,7 +18248,8 @@
     "close": 33.95,
     "entry_score": 928.3,
     "ret_1d": -0.0118,
-    "ret_5d": 0.0648
+    "ret_5d": 0.0648,
+    "ret_10d": -0.1517
    },
    {
     "stock_id": "3491",
@@ -18242,7 +18264,8 @@
     "close": 236.5,
     "entry_score": 904.1,
     "ret_1d": 0.0296,
-    "ret_5d": 0.055
+    "ret_5d": 0.055,
+    "ret_10d": 0.1311
    },
    {
     "stock_id": "6667",
@@ -18250,7 +18273,8 @@
     "close": 261.0,
     "entry_score": 865.1,
     "ret_1d_legacy": 0.023,
-    "ret_5d_legacy": -0.0153
+    "ret_5d_legacy": -0.0153,
+    "ret_10d": -0.0287
    },
    {
     "stock_id": "2413",
@@ -18258,7 +18282,8 @@
     "close": 59.4,
     "entry_score": 849.8,
     "ret_1d": 0.0034,
-    "ret_5d": -0.0741
+    "ret_5d": -0.0741,
+    "ret_10d": -0.138
    },
    {
     "stock_id": "2207",
@@ -18266,7 +18291,8 @@
     "close": 562.0,
     "entry_score": 832.8,
     "ret_1d": -0.0605,
-    "ret_5d": -0.0961
+    "ret_5d": -0.0961,
+    "ret_10d": -0.0445
    },
    {
     "stock_id": "3665",
@@ -18274,7 +18300,8 @@
     "close": 1825.0,
     "entry_score": 822.9,
     "ret_1d": 0.0,
-    "ret_5d": -0.1781
+    "ret_5d": -0.1781,
+    "ret_10d": -0.2795
    },
    {
     "stock_id": "3711",
@@ -18282,7 +18309,8 @@
     "close": 563.0,
     "entry_score": 819.8,
     "ret_1d": 0.0142,
-    "ret_5d": -0.0373
+    "ret_5d": -0.0373,
+    "ret_10d": -0.1048
    },
    {
     "stock_id": "2412",
@@ -18290,7 +18318,8 @@
     "close": 165.0,
     "entry_score": 817.2,
     "ret_1d": -0.0152,
-    "ret_5d": 0.0061
+    "ret_5d": 0.0061,
+    "ret_10d": 0.0242
    },
    {
     "stock_id": "2484",
@@ -18298,7 +18327,8 @@
     "close": 55.6,
     "entry_score": 815.8,
     "ret_1d": 0.0737,
-    "ret_5d": 0.0108
+    "ret_5d": 0.0108,
+    "ret_10d": -0.1457
    },
    {
     "stock_id": "6150",
@@ -18314,7 +18344,8 @@
     "close": 125.0,
     "entry_score": 790.6,
     "ret_1d": 0.024,
-    "ret_5d": -0.02
+    "ret_5d": -0.02,
+    "ret_10d": -0.028
    },
    {
     "stock_id": "3004",
@@ -18322,7 +18353,8 @@
     "close": 130.0,
     "entry_score": 785.4,
     "ret_1d": 0.0231,
-    "ret_5d": -0.0385
+    "ret_5d": -0.0385,
+    "ret_10d": -0.1654
    },
    {
     "stock_id": "3017",
@@ -18330,7 +18362,8 @@
     "close": 3020.0,
     "entry_score": 784.6,
     "ret_1d": -0.0397,
-    "ret_5d": -0.149
+    "ret_5d": -0.149,
+    "ret_10d": -0.2268
    }
   ]
  },
@@ -18887,7 +18920,7 @@
     "close": 49.2,
     "entry_score": 945.1,
     "ret_1d_legacy": 0.001,
-    "ret_5d": 0.0041
+    "ret_5d_legacy": 0.0041
    },
    {
     "stock_id": "2049",
@@ -18903,7 +18936,7 @@
     "close": 58.6,
     "entry_score": 941.9,
     "ret_1d": -0.0119,
-    "ret_5d": 0.087
+    "ret_5d_legacy": 0.087
    },
    {
     "stock_id": "6213",
@@ -18935,7 +18968,7 @@
     "close": 284.0,
     "entry_score": 914.3,
     "ret_1d_legacy": -0.0986,
-    "ret_5d": -0.1426
+    "ret_5d_legacy": -0.1426
    },
    {
     "stock_id": "2468",
@@ -18995,76 +19028,87 @@
     "name": "美吾華",
     "close": 21.55,
     "entry_score": 1201.9,
-    "ret_1d": -0.0046
+    "ret_1d": -0.0046,
+    "ret_5d": -0.007
    },
    {
     "stock_id": "2254",
     "name": "巨鎧精密-創",
     "close": 114.5,
     "entry_score": 1015.5,
-    "ret_1d": 0.048
+    "ret_1d": 0.048,
+    "ret_5d": 0.1135
    },
    {
     "stock_id": "6245",
     "name": "立端",
     "close": 107.0,
     "entry_score": 1009.0,
-    "ret_1d_legacy": 0.0561
+    "ret_1d_legacy": 0.0561,
+    "ret_5d": 0.1449
    },
    {
     "stock_id": "1477",
     "name": "聚陽",
     "close": 249.5,
     "entry_score": 1000.1,
-    "ret_1d": 0.0982
+    "ret_1d": 0.0982,
+    "ret_5d": 0.0721
    },
    {
     "stock_id": "1808",
     "name": "潤隆",
     "close": 39.7,
     "entry_score": 986.9,
-    "ret_1d": 0.0995
+    "ret_1d": 0.0995,
+    "ret_5d": 0.0113
    },
    {
     "stock_id": "6782",
     "name": "視陽",
     "close": 315.5,
     "entry_score": 951.8,
-    "ret_1d": 0.0365
+    "ret_1d": 0.0365,
+    "ret_5d": 0.0872
    },
    {
     "stock_id": "3029",
     "name": "零壹",
     "close": 152.0,
     "entry_score": 942.2,
-    "ret_1d": -0.0033
+    "ret_1d": -0.0033,
+    "ret_5d": -0.0132
    },
    {
     "stock_id": "4576",
     "name": "大銀微系統",
     "close": 224.5,
     "entry_score": 931.0,
-    "ret_1d": 0.0356
+    "ret_1d": 0.0356,
+    "ret_5d": 0.0
    },
    {
     "stock_id": "6922",
     "name": "宸曜",
     "close": 209.0,
     "entry_score": 911.9,
-    "ret_1d_legacy": 0.0144
+    "ret_1d_legacy": 0.0144,
+    "ret_5d": 0.0383
    },
    {
     "stock_id": "6690",
     "name": "安碁資訊",
     "close": 302.5,
-    "entry_score": 891.2
+    "entry_score": 891.2,
+    "ret_5d": 0.0826
    },
    {
     "stock_id": "2849",
     "name": "安泰銀",
     "close": 16.6,
     "entry_score": 886.3,
-    "ret_1d": -0.003
+    "ret_1d": -0.003,
+    "ret_5d": 0.0181
    },
    {
     "stock_id": "7714",
@@ -19078,14 +19122,16 @@
     "name": "耕興",
     "close": 206.0,
     "entry_score": 834.8,
-    "ret_1d": 0.0049
+    "ret_1d": 0.0049,
+    "ret_5d": -0.0388
    },
    {
     "stock_id": "6579",
     "name": "研揚",
     "close": 142.5,
     "entry_score": 833.4,
-    "ret_1d": 0.0246
+    "ret_1d": 0.0246,
+    "ret_5d": 0.0175
    },
    {
     "stock_id": "5490",
@@ -19099,35 +19145,40 @@
     "name": "力領科技",
     "close": 145.5,
     "entry_score": 821.3,
-    "ret_1d_legacy": 0.0481
+    "ret_1d_legacy": 0.0481,
+    "ret_5d": -0.0172
    },
    {
     "stock_id": "2597",
     "name": "潤弘",
     "close": 195.5,
     "entry_score": 811.6,
-    "ret_1d": 0.0205
+    "ret_1d": 0.0205,
+    "ret_5d": -0.0026
    },
    {
     "stock_id": "2412",
     "name": "中華電",
     "close": 166.0,
     "entry_score": 809.6,
-    "ret_1d": -0.009
+    "ret_1d": -0.009,
+    "ret_5d": 0.0181
    },
    {
     "stock_id": "6213",
     "name": "聯茂",
     "close": 528.0,
     "entry_score": 809.6,
-    "ret_1d": -0.0265
+    "ret_1d": -0.0265,
+    "ret_5d": -0.1856
    },
    {
     "stock_id": "3704",
     "name": "合勤控",
     "close": 40.4,
     "entry_score": 804.0,
-    "ret_1d": 0.0025
+    "ret_1d": 0.0025,
+    "ret_5d": 0.0693
    }
   ]
  },
@@ -19470,7 +19521,7 @@
     "name": "普萊德",
     "close": 169.5,
     "entry_score": 1024.5,
-    "ret_1d": -0.0531
+    "ret_1d_legacy": -0.0531
    },
    {
     "stock_id": "7799",
@@ -19498,7 +19549,7 @@
     "name": "創泓科技",
     "close": 207.0,
     "entry_score": 998.9,
-    "ret_1d": -0.0725
+    "ret_1d_legacy": -0.0725
    },
    {
     "stock_id": "4540",
@@ -19512,7 +19563,7 @@
     "name": "捷波",
     "close": 49.0,
     "entry_score": 943.9,
-    "ret_1d": 0.0327
+    "ret_1d_legacy": 0.0327
    },
    {
     "stock_id": "3029",
@@ -19526,14 +19577,14 @@
     "name": "能率",
     "close": 32.3,
     "entry_score": 935.7,
-    "ret_1d": -0.0526
+    "ret_1d_legacy": -0.0526
    },
    {
     "stock_id": "6570",
     "name": "維田",
     "close": 44.85,
     "entry_score": 931.7,
-    "ret_1d": -0.019
+    "ret_1d_legacy": -0.019
    },
    {
     "stock_id": "2374",
@@ -19561,7 +19612,7 @@
     "name": "宸曜",
     "close": 224.5,
     "entry_score": 910.6,
-    "ret_1d": -0.0401
+    "ret_1d_legacy": -0.0401
    }
   ]
  },
@@ -19572,121 +19623,266 @@
     "stock_id": "2412",
     "name": "中華電",
     "close": 168.5,
-    "entry_score": 1031.2
+    "entry_score": 1031.2,
+    "ret_1d": 0.003
    },
    {
     "stock_id": "3285",
     "name": "微端",
     "close": 65.5,
-    "entry_score": 999.3
+    "entry_score": 999.3,
+    "ret_1d": -0.0992
    },
    {
     "stock_id": "1232",
     "name": "大統益",
     "close": 176.0,
-    "entry_score": 995.3
+    "entry_score": 995.3,
+    "ret_1d": -0.0227
    },
    {
     "stock_id": "6150",
     "name": "撼訊",
     "close": 88.0,
-    "entry_score": 987.0
+    "entry_score": 987.0,
+    "ret_1d": 0.0114
    },
    {
     "stock_id": "3029",
     "name": "零壹",
     "close": 145.0,
-    "entry_score": 960.2
+    "entry_score": 960.2,
+    "ret_1d": 0.0345
    },
    {
     "stock_id": "2109",
     "name": "華豐",
     "close": 14.15,
-    "entry_score": 956.5
+    "entry_score": 956.5,
+    "ret_1d": -0.0141
    },
    {
     "stock_id": "1210",
     "name": "大成",
     "close": 52.7,
-    "entry_score": 955.1
+    "entry_score": 955.1,
+    "ret_1d": 0.0019
    },
    {
     "stock_id": "3564",
     "name": "其陽",
     "close": 60.1,
-    "entry_score": 939.0
+    "entry_score": 939.0,
+    "ret_1d": 0.0998
    },
    {
     "stock_id": "7867",
     "name": "特力屋",
     "close": 44.1,
-    "entry_score": 926.8
+    "entry_score": 926.8,
+    "ret_1d": 0.0068
    },
    {
     "stock_id": "6556",
     "name": "勝品",
     "close": 64.5,
-    "entry_score": 921.9
+    "entry_score": 921.9,
+    "ret_1d": 0.0
    },
    {
     "stock_id": "2597",
     "name": "潤弘",
     "close": 202.0,
-    "entry_score": 917.7
+    "entry_score": 917.7,
+    "ret_1d": -0.0347
    },
    {
     "stock_id": "7799",
     "name": "禾榮科",
     "close": 512.0,
-    "entry_score": 915.8
+    "entry_score": 915.8,
+    "ret_1d": -0.0137
    },
    {
     "stock_id": "7823",
     "name": "奧義賽博-KY創",
     "close": 82.2,
-    "entry_score": 893.0
+    "entry_score": 893.0,
+    "ret_1d": 0.0998
    },
    {
     "stock_id": "6670",
     "name": "復盛應用",
     "close": 278.0,
-    "entry_score": 888.7
+    "entry_score": 888.7,
+    "ret_1d": 0.0036
    },
    {
     "stock_id": "5490",
     "name": "同亨",
     "close": 42.1,
-    "entry_score": 882.1
+    "entry_score": 882.1,
+    "ret_1d": 0.0214
    },
    {
     "stock_id": "2207",
     "name": "和泰車",
     "close": 540.0,
-    "entry_score": 874.6
+    "entry_score": 874.6,
+    "ret_1d": -0.0056
    },
    {
     "stock_id": "6782",
     "name": "視陽",
     "close": 337.5,
-    "entry_score": 873.9
+    "entry_score": 873.9,
+    "ret_1d": 0.0163
    },
    {
     "stock_id": "3704",
     "name": "合勤控",
     "close": 40.2,
-    "entry_score": 853.2
+    "entry_score": 853.2,
+    "ret_1d": 0.0746
    },
    {
     "stock_id": "3023",
     "name": "信邦",
     "close": 296.5,
-    "entry_score": 845.4
+    "entry_score": 845.4,
+    "ret_1d": -0.0202
    },
    {
     "stock_id": "1477",
     "name": "聚陽",
     "close": 267.5,
-    "entry_score": 843.1
+    "entry_score": 843.1,
+    "ret_1d": 0.0
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "stocks": [
+   {
+    "stock_id": "2395",
+    "name": "研華",
+    "close": 676.0,
+    "entry_score": 1019.3
+   },
+   {
+    "stock_id": "7714",
+    "name": "創泓科技",
+    "close": 211.0,
+    "entry_score": 1006.3
+   },
+   {
+    "stock_id": "6614",
+    "name": "資拓宏宇",
+    "close": 61.4,
+    "entry_score": 992.2
+   },
+   {
+    "stock_id": "7717",
+    "name": "萊德光電-KY",
+    "close": 683.0,
+    "entry_score": 970.9
+   },
+   {
+    "stock_id": "3564",
+    "name": "其陽",
+    "close": 66.1,
+    "entry_score": 956.3
+   },
+   {
+    "stock_id": "6150",
+    "name": "撼訊",
+    "close": 89.0,
+    "entry_score": 936.8
+   },
+   {
+    "stock_id": "6263",
+    "name": "普萊德",
+    "close": 171.0,
+    "entry_score": 936.3
+   },
+   {
+    "stock_id": "6670",
+    "name": "復盛應用",
+    "close": 279.0,
+    "entry_score": 909.9
+   },
+   {
+    "stock_id": "3029",
+    "name": "零壹",
+    "close": 150.0,
+    "entry_score": 899.3
+   },
+   {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "close": 133.0,
+    "entry_score": 890.7
+   },
+   {
+    "stock_id": "3045",
+    "name": "台灣大",
+    "close": 130.0,
+    "entry_score": 887.5
+   },
+   {
+    "stock_id": "3704",
+    "name": "合勤控",
+    "close": 43.2,
+    "entry_score": 886.4
+   },
+   {
+    "stock_id": "3297",
+    "name": "杭特",
+    "close": 27.35,
+    "entry_score": 885.2
+   },
+   {
+    "stock_id": "6214",
+    "name": "精誠",
+    "close": 189.0,
+    "entry_score": 881.1
+   },
+   {
+    "stock_id": "5490",
+    "name": "同亨",
+    "close": 43.0,
+    "entry_score": 879.6
+   },
+   {
+    "stock_id": "2542",
+    "name": "興富發",
+    "close": 39.4,
+    "entry_score": 871.8
+   },
+   {
+    "stock_id": "8478",
+    "name": "東哥遊艇",
+    "close": 118.0,
+    "entry_score": 871.6
+   },
+   {
+    "stock_id": "2254",
+    "name": "巨鎧精密-創",
+    "close": 127.5,
+    "entry_score": 871.1
+   },
+   {
+    "stock_id": "5203",
+    "name": "訊連",
+    "close": 62.9,
+    "entry_score": 870.9
+   },
+   {
+    "stock_id": "3661",
+    "name": "世芯-KY",
+    "close": 4040.0,
+    "entry_score": 869.9
    }
   ]
  }
