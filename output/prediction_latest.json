@@ -1,69 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "generated_at": "08:02",
-  "xgb_prob_up": 0.595,
+  "xgb_prob_up": 0.592,
   "xgb_label": "偏多",
   "market_data": {
-    "vix": 23.25,
-    "sp500_ret": 0.0028,
-    "nasdaq_ret": 0.0109,
-    "sox_ret": 0.0424,
-    "tsm_adr_ret": 0.0207,
-    "futures_net": -96653.0,
-    "night_change": 642.0,
+    "vix": 25.4,
+    "sp500_ret": -0.013,
+    "nasdaq_ret": -0.0087,
+    "sox_ret": -0.0052,
+    "tsm_adr_ret": -0.0179,
+    "futures_net": -93429.0,
+    "night_change": -246.0,
     "pcr": null,
-    "taiex_rsi": 36.33981293676941,
-    "macd_hist": -73.16091641114872,
-    "dist_ma20": -6.497129641036226,
-    "dist_ma60": -16.23197583624709,
-    "taiex_ret_5d": -9.998843042940631,
-    "taiex_ret_20d": -15.580173221622772,
+    "taiex_rsi": 34.82084726798321,
+    "macd_hist": -422.790459942079,
+    "dist_ma20": -7.3796743199464165,
+    "dist_ma60": -17.288765983100696,
+    "taiex_ret_5d": -7.24195923082156,
+    "taiex_ret_20d": -9.815080460930591,
     "buyback_count": 0,
     "disposition_count": 20,
-    "jpy_ret": 0.0029,
-    "arkk_ret": 0.0067,
-    "hyg_ret": 0.0022,
-    "night_trend": "↑ 偏強",
-    "market_revenue_yoy": 0.1585,
-    "market_foreign_holding_chg": -3.5479
+    "jpy_ret": -0.0009,
+    "arkk_ret": 0.0046,
+    "hyg_ret": -0.0004,
+    "night_trend": "↓ 走弱",
+    "market_revenue_yoy": 0.1556,
+    "market_foreign_holding_chg": -2.097
   },
   "regime": {
-    "label": "short_squeeze",
-    "label_zh": "⚠️ 軋空日",
-    "win_rate": 55.0
+    "label": "double_whipsaw",
+    "label_zh": "🔄 多空雙巴日",
+    "win_rate": 45.0
   },
   "scenario": {
-    "main_scenario": "外資空單 -96,653 口，若開盤方向錯誤，空方被迫回補 → 先拉高再轉弱",
-    "best_strategy": "等開盤15分鐘方向確認後再進場，避免追空缺口",
+    "main_scenario": "VIX=25.4 高波動，方向不明，上下兩難，策略錯誤易被雙向停損",
+    "best_strategy": "縮小倉位 / 等待方向確認 / 以日內區間交易為主",
     "danger_signals": [
-      "軋空風險：若開盤跳空向上超過150pt，空單需謹慎",
-      "外資空單極重（-96,653口），軋空風險高",
-      "夜盤缺口 +642pt 過大，易反轉"
+      "外資空單極重（-93,429口），軋空風險高",
+      "VIX=25.4 高波動，假突破機率高",
+      "夜盤缺口 -246pt 過大，易反轉"
     ],
     "forbidden_actions": [
-      "禁止追多缺口超過200pt",
-      "禁止反彈高點追多（軋空陷阱）",
-      "開盤前30分鐘禁止追空"
+      "禁止追空缺口超過200pt",
+      "禁止反彈高點追多（軋空陷阱）"
     ]
   },
   "risk": {
-    "level": "medium",
-    "score": 0.4,
+    "level": "extreme",
+    "score": 0.75,
     "factors": [
       {
+        "name": "VIX偏高",
+        "description": "VIX=25.4，波動擴大",
+        "action": "縮小倉位50%"
+      },
+      {
         "name": "外資空單極重",
-        "description": "-96,653口，軋空/崩潰雙向風險",
+        "description": "-93,429口，軋空/崩潰雙向風險",
         "action": "避免重押方向"
       },
       {
         "name": "夜盤大缺口",
-        "description": "夜盤 +642pt，開盤後可能快速反轉",
+        "description": "夜盤 -246pt，開盤後可能快速反轉",
         "action": "禁止追缺口超過200pt"
+      },
+      {
+        "name": "結算日",
+        "description": "2026-12-16 台指期結算日，波動加大",
+        "action": "降低槓桿"
       }
     ]
   },
   "news_sentiment": {
-    "market_impact": 0.15,
+    "market_impact": 0.28,
     "key_events": [],
     "bullish_count": 0,
     "bearish_count": 0
