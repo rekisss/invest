@@ -2098,5 +2098,20 @@
   "actual_up": false,
   "hit": null,
   "hit_h5": null
+ },
+ {
+  "date": "2026-12-16",
+  "taiex_close": 36866.52,
+  "taiex_close_date": "2026-12-16",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": 764.46,
+  "taiex_pct": 0.021174968962989902,
+  "actual_up": true,
+  "pred_date": "2026-12-16",
+  "xgb_prob_up": 0.592,
+  "pred_label": "偏多",
+  "directional": true,
+  "hit": true,
+  "hit_h5": null
  }
 ]
