@@ -392,18 +392,11 @@
   "taiex_change": 191.96,
   "taiex_pct": 0.00427254168599354,
   "actual_up": true,
-  "pred_date": "2026-08-11",
-  "xgb_prob_up": 0.54,
-  "pred_label": "偏多",
-  "directional": false,
   "taiex_close_legacy": 44928.76,
   "taiex_close_date": "2026-08-11",
   "close_source": "TWSE FMTQIK",
   "hit": null,
-  "hit_h5": null,
-  "ret_h5": 2.07,
-  "hit_h5_date": "2026-08-17",
-  "hit_h5_span_bdays": 5
+  "hit_h5": null
  },
  {
   "date": "2026-08-12",
@@ -2094,7 +2087,10 @@
   "pred_label": "偏多",
   "directional": true,
   "hit": true,
-  "hit_h5": null
+  "hit_h5": true,
+  "ret_h5": 7.11,
+  "hit_h5_date": "2026-12-22",
+  "hit_h5_span_bdays": 5
  },
  {
   "date": "2026-12-17",
@@ -2137,6 +2133,21 @@
   "pred_date": "2026-12-21",
   "xgb_prob_up": 0.53,
   "pred_label": "中性",
+  "directional": false,
+  "hit": null,
+  "hit_h5": null
+ },
+ {
+  "date": "2026-12-22",
+  "taiex_close": 38667.49,
+  "taiex_close_date": "2026-12-22",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": -853.2,
+  "taiex_pct": -0.02158869189783894,
+  "actual_up": false,
+  "pred_date": "2026-12-22",
+  "xgb_prob_up": 0.532,
+  "pred_label": "偏多",
   "directional": false,
   "hit": null,
   "hit_h5": null
