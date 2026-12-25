@@ -427,18 +427,11 @@
   "taiex_change": -210.47,
   "taiex_pct": -0.004573299250697742,
   "actual_up": false,
-  "pred_date": "2026-08-14",
-  "xgb_prob_up": 0.411,
-  "pred_label": "偏空",
-  "directional": true,
   "taiex_close_legacy": 46021.48,
   "taiex_close_date": "2026-08-14",
   "close_source": "TWSE FMTQIK",
-  "hit": true,
-  "hit_h5": true,
-  "ret_h5": -2.36,
-  "hit_h5_date": "2026-08-20",
-  "hit_h5_span_bdays": 5
+  "hit": null,
+  "hit_h5": null
  },
  {
   "date": "2026-08-17",
