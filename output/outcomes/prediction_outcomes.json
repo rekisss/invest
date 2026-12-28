@@ -440,18 +440,11 @@
   "taiex_pct": 0.0010098009190365976,
   "actual_up": true,
   "taiex_name": "發行量加權股價指數",
-  "pred_date": "2026-08-17",
-  "xgb_prob_up": 0.553,
-  "pred_label": "偏多",
-  "directional": true,
   "taiex_close_legacy": 45811.01,
   "taiex_close_date": "2026-08-17",
   "close_source": "TWSE FMTQIK",
-  "hit": true,
-  "hit_h5": false,
-  "ret_h5": -1.28,
-  "hit_h5_date": "2026-08-21",
-  "hit_h5_span_bdays": 5
+  "hit": null,
+  "hit_h5": null
  },
  {
   "date": "2026-08-18",
@@ -2120,7 +2113,10 @@
   "pred_label": "中性",
   "directional": false,
   "hit": null,
-  "hit_h5": null
+  "hit_h5": null,
+  "ret_h5": -1.48,
+  "hit_h5_date": "2026-12-28",
+  "hit_h5_span_bdays": 5
  },
  {
   "date": "2026-12-22",
@@ -2165,6 +2161,21 @@
   "pred_label": "偏多",
   "directional": false,
   "hit": null,
+  "hit_h5": null
+ },
+ {
+  "date": "2026-12-28",
+  "taiex_close": 37870.34,
+  "taiex_close_date": "2026-12-28",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": -169.68,
+  "taiex_pct": -0.004460565478146444,
+  "actual_up": false,
+  "pred_date": "2026-12-28",
+  "xgb_prob_up": 0.387,
+  "pred_label": "偏空",
+  "directional": true,
+  "hit": true,
   "hit_h5": null
  }
 ]
