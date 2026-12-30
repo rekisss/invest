@@ -2142,7 +2142,10 @@
   "pred_label": "偏空",
   "directional": false,
   "hit": null,
-  "hit_h5": null
+  "hit_h5": null,
+  "ret_h5": 1.06,
+  "hit_h5_date": "2026-12-30",
+  "hit_h5_span_bdays": 5
  },
  {
   "date": "2026-12-24",
@@ -2187,6 +2190,17 @@
   "pred_label": "偏空",
   "directional": true,
   "hit": false,
+  "hit_h5": null
+ },
+ {
+  "date": "2026-12-30",
+  "taiex_close": 39075.91,
+  "taiex_close_date": "2026-12-30",
+  "close_source": "TWSE FMTQIK",
+  "taiex_change": 301.47,
+  "taiex_pct": 0.007774967220674268,
+  "actual_up": true,
+  "hit": null,
   "hit_h5": null
  }
 ]
